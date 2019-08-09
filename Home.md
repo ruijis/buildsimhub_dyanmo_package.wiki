@@ -3,10 +3,8 @@
 # Getting Started with BuildSimHub Dynamo
 
 ## 1. Installing BuildSimHub Dynamo Package
-### 1.1. Installing manually (Recommended)
-### 1.2. Installing online (Issues to be solved)
-* Searching “BuildSimHub” in Dynamo online package search and install it.
-
+- [Installing manually (Recommended)](https://github.com/ladybug-tools/butterfly/wiki/1.-blueCFD-Core-(OpenFOAM)-Installation)
+- [Installing online](https://github.com/ruijis/buildsimhub_dyanmo_package/wiki/Installing-online)
 
 ## 2. Running Simulation on BuildSimHub
 ### 2.1. Dynamo Player
