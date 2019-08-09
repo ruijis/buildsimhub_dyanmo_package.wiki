@@ -8,6 +8,5 @@
 
 ## 2. Running Simulations
 ### 2.1. [Dynamo Player](https://github.com/ruijis/buildsimhub_dyanmo_package/wiki/2.1.-Dynamo-Player)
-
 ### 2.2. [Dynamo](https://github.com/ruijis/buildsimhub_dyanmo_package/wiki/2.2.-Dynamo)
 
