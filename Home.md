@@ -4,10 +4,6 @@
 
 ## 1. Installing BuildSimHub Dynamo Package
 ### 1.1. Installing manually (Recommended)
-* Downloading the package and pasting out sample files.
-* Getting packages’ root directory in Dynamo package manager.
-* Moving the BuildSimHub package to the directory.
-
 ### 1.2. Installing online (Issues to be solved)
 * Searching “BuildSimHub” in Dynamo online package search and install it.
 
